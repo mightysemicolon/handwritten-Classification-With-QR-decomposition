@@ -12,7 +12,7 @@ The test set has 600 images, 60 for each digit, with labels in `test labels.csv`
 
 The data is in `TinyMNIST.rar`. Extract it next to the notebooks so that the folder `TinyMNIST/` exists.
 
-## Method 1: least squares with QR (`Project-3-QR.ipynb`)
+## Method 1: least squares with QR (`handwritten-Classification-QR.ipynb`)
 
 For each digit `d`, take 105 training images and put them as columns of a matrix `A_d` (784 x 105).
 
@@ -26,7 +26,7 @@ for all ten digits, using the QR decomposition of `A_d`. The residual tells how 
 
 Accuracy: **92.33%**
 
-## Method 2: SVD basis (`Project-3-QR_SVD.ipynb`)
+## Method 2: SVD basis (`handwritten-Classification-QR_SVD.ipynb`)
 
 Here I use 400 training images per digit, so `A_d` is 784 x 400. Instead of using all the columns, I compute the SVD of `A_d` and keep only the first 20 left singular vectors. These 20 vectors are the main "directions" of that digit, and the rest is mostly individual handwriting differences and noise.
 
@@ -59,3 +59,8 @@ Both notebooks also plot, for each true digit, how the predictions are distribut
 ## Requirements
 
 numpy, pandas, matplotlib
+
+## Authorship
+
+All code in this repository was written by me, Mahan Keramati, without
+the help of AI tools.
